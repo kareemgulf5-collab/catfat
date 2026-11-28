@@ -152,6 +152,9 @@ export const BRANDS = [
           {price:16, weight:"14-15 gm", pack:"Tree", no:"Piece 72", box:"40×28×23", carton:"TREE 6 × 72 pcs", cbm:"0.0258", ft:"2,520"},
           {price:23.5, weight:"14-15 gm", pack:"Tree", no:"Piece 120", box:"44.5×32×28", carton:"TREE 6 × 120 pcs", cbm:"0.0399", ft:"1,593"}
         ]},
+      { id:"mj-monster", name:"Bubble Gum Lollipop — Monster Box", name_ar:"مصاصة محشية لبان — علبة الوحش", name_fr:"Sucette fourrée chewing-gum — boîte monstre", thumb:"mj_monster_green", flav:"f037",
+        flavours:["Mixed Monster flavors"],
+        rows:[{price:null, weight:"14-15 gm", pack:"Box", no:"Piece 50", box:"—", carton:"BOX 8 × 50 pcs", cbm:"—", ft:"—"}]},
       { id:"mj-gift", name:"Bubble Gum Lollipop — Gift Box", name_ar:"مصاصة محشية لبان — علبة هدية", name_fr:"Sucette fourrée chewing-gum — coffret cadeau", thumb:"t027", flav:"f027",
         flavours:["Mixed Monster flavors"],
         rows:[{price:19, weight:"14-15 gm", pack:"Box", no:"Piece 30", box:"22×28×50", carton:"BOX 24 × 30 pcs", cbm:"0.0308", ft:"2,064"}]},
