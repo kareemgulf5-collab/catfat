@@ -235,3 +235,29 @@ export const BRANDS = [
     ]
   },
 ];
+
+/* الوكلاء — وكيل كل دولة والمنتجات اللي بيوزعها.
+   c = اسم الدولة بالإنجليزي (لازم يطابق COUNTRIES في app.js).
+   items = id الماركة من BRANDS فوق، أو:
+     'all'    = كل المنتجات
+     'snacks' = كل السناكس (كل ماركة cat:"snacks")
+     'pasta'  = مكرونة (مش في الكتالوج)            ← عدّل الوكلاء هنا */
+export const AGENTS = [
+  { c:'Saudi Arabia',  items:['chillout','tuttilolly'] },
+  { c:'UAE',           items:['mojo'] },
+  { c:'Qatar',         items:['all'] },
+  { c:'Jordan',        items:['chillout'] },
+  { c:'Palestine',     items:['chillout','crazycrisps','special'] },
+  { c:'Lebanon',       items:['chillout'] },
+  { c:'Libya',         items:['chillout','crazycrisps','special'] },
+  { c:'Morocco',       items:['chillout','special','mojo','honey'] },
+  { c:'South Africa',  items:['chillout'] },
+  { c:'Kenya',         items:['chillout'] },
+  { c:'Mauritius',     items:['chillout'] },
+  { c:'France',        items:['snacks'] },
+  { c:'Netherlands',   items:['chillout','special'] },
+  { c:'Italy',         items:['chillout','pasta'] },
+  { c:'Greece',        items:['pasta'] },
+  { c:'Cuba',          items:['all'] },
+  { c:'Caribbean',     items:['all'] },
+];

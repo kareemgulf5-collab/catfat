@@ -1,4 +1,4 @@
-import { BRANDS } from './data.js';
+import { BRANDS, AGENTS } from './data.js';
 import { initAuth, auth, isAdmin, isIn, logout, changeOwnPassword } from './auth.js';
 import { viewInvoices, viewInvoiceEditor, viewUsers, viewLogin, mountInvoiceView, invoiceClick, invoiceInput, invoiceChange, invoiceKey, invoiceSubmit, confirmLeave, editorHash, hasUnsaved, resetAppState, toast } from './invoices.js';
 
@@ -8,11 +8,11 @@ export const img = k => k ? `${k}.webp` : '';
 const COUNTRIES = [
   {r:'gulf', list:[['الإمارات','UAE'],['السعودية','Saudi Arabia'],['قطر','Qatar'],['الكويت','Kuwait'],['البحرين','Bahrain'],['عمان','Oman'],['العراق','Iraq'],['الأردن','Jordan'],['فلسطين','Palestine'],['لبنان','Lebanon'],['سوريا','Syria'],['اليمن','Yemen'],['تركيا','Turkey']]},
   {r:'africa', list:[['ليبيا','Libya'],['المغرب','Morocco'],['السودان','Sudan'],['جنوب أفريقيا','South Africa'],['كينيا','Kenya'],['أوغندا','Uganda'],['جيبوتي','Djibouti'],['تشاد','Chad'],['السنغال','Senegal'],['مدغشقر','Madagascar'],['موريشيوس','Mauritius'],['ساو تومي','São Tomé'],['النيجر','Niger',1],['غانا','Ghana',1]]},
-  {r:'europe', list:[['ألمانيا','Germany'],['فرنسا','France'],['هولندا','Netherlands'],['بلجيكا','Belgium'],['السويد','Sweden'],['إنجلترا','England'],['النرويج','Norway',1]]},
-  {r:'americas', list:[['أمريكا','United States'],['كندا','Canada'],['كوبا','Cuba']]},
+  {r:'europe', list:[['ألمانيا','Germany'],['فرنسا','France'],['هولندا','Netherlands'],['بلجيكا','Belgium'],['إيطاليا','Italy'],['اليونان','Greece'],['السويد','Sweden'],['إنجلترا','England'],['النرويج','Norway',1]]},
+  {r:'americas', list:[['أمريكا','United States'],['كندا','Canada'],['كوبا','Cuba'],['الكاريبي','Caribbean']]},
   {r:'asia', list:[['الهند','India']]},
 ];
-const COUNTRY_FR = {'UAE':'Émirats arabes unis','Saudi Arabia':'Arabie saoudite','Qatar':'Qatar','Kuwait':'Koweït','Bahrain':'Bahreïn','Oman':'Oman','Iraq':'Irak','Jordan':'Jordanie','Palestine':'Palestine','Lebanon':'Liban','Syria':'Syrie','Yemen':'Yémen','Turkey':'Turquie','Libya':'Libye','Morocco':'Maroc','Sudan':'Soudan','South Africa':'Afrique du Sud','Kenya':'Kenya','Uganda':'Ouganda','Djibouti':'Djibouti','Chad':'Tchad','Senegal':'Sénégal','Madagascar':'Madagascar','Mauritius':'Maurice','São Tomé':'Sao Tomé','Niger':'Niger','Ghana':'Ghana','Germany':'Allemagne','France':'France','Netherlands':'Pays-Bas','Belgium':'Belgique','Sweden':'Suède','England':'Angleterre','Norway':'Norvège','United States':'États-Unis','Canada':'Canada','Cuba':'Cuba','India':'Inde'};
+const COUNTRY_FR = {'UAE':'Émirats arabes unis','Saudi Arabia':'Arabie saoudite','Qatar':'Qatar','Kuwait':'Koweït','Bahrain':'Bahreïn','Oman':'Oman','Iraq':'Irak','Jordan':'Jordanie','Palestine':'Palestine','Lebanon':'Liban','Syria':'Syrie','Yemen':'Yémen','Turkey':'Turquie','Libya':'Libye','Morocco':'Maroc','Sudan':'Soudan','South Africa':'Afrique du Sud','Kenya':'Kenya','Uganda':'Ouganda','Djibouti':'Djibouti','Chad':'Tchad','Senegal':'Sénégal','Madagascar':'Madagascar','Mauritius':'Maurice','São Tomé':'Sao Tomé','Niger':'Niger','Ghana':'Ghana','Germany':'Allemagne','France':'France','Netherlands':'Pays-Bas','Belgium':'Belgique','Sweden':'Suède','England':'Angleterre','Norway':'Norvège','United States':'États-Unis','Canada':'Canada','Cuba':'Cuba','India':'Inde','Italy':'Italie','Greece':'Grèce','Caribbean':'Caraïbes'};
 const ACTIVE_COUNTRIES = COUNTRIES.reduce((s,g)=>s+g.list.filter(c=>!c[2]).length,0);
 
 const TR = {
@@ -114,6 +114,9 @@ Object.assign(TR.ar, {"secTeam": "السيلز والسوشيال", "internalOnl
 Object.assign(TR.en, {"secTeam": "Sales & social", "internalOnly": "Internal — not printed", "f_salesName": "Sales name", "f_socialName": "Social name", "thTeam": "Sales / social", "invSearch": "Search by number, customer, country or sales"});
 Object.assign(TR.ar, {"discAll": "على كل الفاتورة", "discMarked": "على المنتجات المعلّمة", "applyDisc": "+ خصم على ده بس", "onDisc": "عليه خصم ✓"});
 Object.assign(TR.en, {"discAll": "on whole invoice", "discMarked": "on marked products", "applyDisc": "+ Discount this only", "onDisc": "Discounted ✓"});
+Object.assign(TR.ar, {"agTitle": "الوكلاء", "agSub": "وكلاء إيجي جلف المعتمدين في كل دولة، والمنتجات اللي بيوزعوها.", "agProduct": "الوكلاء", "agBrand": "وكلاء {b}:", "agAll": "كل المنتجات", "agSnacks": "كل السناكس", "agPasta": "مكرونة", "agCountry": "الدولة", "agItems": "المنتجات", "agMark": "وكيل"});
+Object.assign(TR.en, {"agTitle": "Our agents", "agSub": "EgyGulf's authorised agents in each country and the products they distribute.", "agProduct": "Agents", "agBrand": "{b} agents:", "agAll": "All products", "agSnacks": "All snacks", "agPasta": "Pasta", "agCountry": "Country", "agItems": "Products", "agMark": "agent"});
+Object.assign(TR.fr, {"agTitle": "Nos agents", "agSub": "Les agents agréés d'EgyGulf dans chaque pays et les produits qu'ils distribuent.", "agProduct": "Agents", "agBrand": "Agents {b} :", "agAll": "Tous les produits", "agSnacks": "Tous les snacks", "agPasta": "Pâtes", "agCountry": "Pays", "agItems": "Produits", "agMark": "agent"});
 let lang = 'ar';
 try{ const s = localStorage.getItem('eg-lang'); if(s==='en'||s==='ar'||s==='fr') lang = s; }catch(e){}
 export const t = (k, vars={}) => String(TR[lang][k] ?? TR.en[k] ?? TR.ar[k] ?? k).replace(/\{(\w+)\}/g,(_,v)=>vars[v] ?? '');
@@ -138,6 +141,12 @@ const brandMin = b => minPrice(b.products.flatMap(p=>p.rows));
 const waLink = msg => `https://wa.me/${WA}?text=${encodeURIComponent(msg)}`;
 export const esc = s => String(s ?? '').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const totalProducts = BRANDS.reduce((s,b)=>s+b.products.length,0);
+const CTRY = Object.fromEntries(COUNTRIES.flatMap(g=>g.list.map(c=>[c[1],c[0]])));
+const cName = en => lang==='ar' ? (CTRY[en]||en) : lang==='fr' ? (COUNTRY_FR[en]||en) : en;
+const AGENT_SET = new Set(AGENTS.map(a=>a.c));
+const agentsFor = b => AGENTS.filter(a=>a.items.some(i=> i==='all' || i===b.id || (i==='snacks' && b.cat==='snacks')));
+const agItem = i => i==='all' ? t('agAll') : i==='snacks' ? t('agSnacks') : i==='pasta' ? t('agPasta') : esc((BRANDS.find(b=>b.id===i)||{name:i}).name);
+const agChips = list => `<div class="chips ag-chips">${list.map(a=>`<span>${esc(cName(a.c))}</span>`).join('')}</div>`;
 
 /* state + routing */
 const state = { cat:'all', q:'', plCat:'all' };
@@ -240,8 +249,14 @@ function countriesSection(){
     <div class="region-grid">${COUNTRIES.map(g=>{
       const n = g.list.filter(c=>!c[2]).length;
       return `<div class="region"><h3>${t(g.r)} <span class="num">${n}</span></h3><ul>${g.list.map(c=>
-        `<li class="${c[2]?'soon':''}" ${c[2]?`data-soon="${t('soon')}"`:''}>${lang==='ar'?c[0]:lang==='fr'?(COUNTRY_FR[c[1]]||c[1]):c[1]}</li>`).join('')}</ul></div>`;
-    }).join('')}</div></div></section>`;
+        `<li class="${c[2]?'soon':''}${AGENT_SET.has(c[1])?' agent':''}" ${c[2]?`data-soon="${t('soon')}"`:''} ${AGENT_SET.has(c[1])?`title="${t('agMark')}"`:''}>${lang==='ar'?c[0]:lang==='fr'?(COUNTRY_FR[c[1]]||c[1]):c[1]}</li>`).join('')}</ul></div>`;
+    }).join('')}</div>
+    <div class="agents">
+      <h3>${t('agTitle')}</h3><p>${t('agSub')}</p>
+      <div class="table-wrap"><table class="ag-table"><thead><tr><th>${t('agCountry')}</th><th>${t('agItems')}</th></tr></thead><tbody>
+      ${AGENTS.map(a=>`<tr><td>${esc(cName(a.c))}</td><td><div class="chips">${a.items.map(i=>`<span class="${i==='all'||i==='snacks'?'all':''}">${agItem(i)}</span>`).join('')}</div></td></tr>`).join('')}
+      </tbody></table></div>
+    </div></div></section>`;
 }
 
 function viewBrand(id){
@@ -255,6 +270,7 @@ function viewBrand(id){
       <div><h1>${esc(b.name)}</h1><p>${esc(bTag(b))} — ${b.products.length} ${b.products.length>1?t('products'):t('product1')}</p></div>
       ${mp!=null?`<div class="from">${t('from')}<b class="num">${money(mp)}</b>${t('perCarton')}</div>`:''}
     </div>
+    ${(()=>{ const ag = agentsFor(b); return ag.length ? `<div class="brand-agents"><b>${t('agBrand',{b:esc(b.name)})}</b>${agChips(ag)}</div>` : ''; })()}
     <div class="product-grid">${b.products.map(p=>{
       const pm = minPrice(p.rows);
       return `<button type="button" class="product-card" data-go="brand/${b.id}/${p.id}">
@@ -366,6 +382,7 @@ function openProduct(bid, pid, rowIdx){
       </div>
     </div>
     <div class="m-body">
+      ${(()=>{ const ag = agentsFor(b); return ag.length ? `<h3>${t('agProduct')} <small>${ag.length} ${t('countriesN')}</small></h3>${agChips(ag)}` : ''; })()}
       <h3>${t('mFlavours')}</h3>
       <div class="flav-img"><img src="${img(p.flav)}" alt="" loading="lazy"></div>
       <h3>${t('mSpecs')} ${p.rows.length>1?`<small>${t('mPick')}</small>`:''}</h3>
