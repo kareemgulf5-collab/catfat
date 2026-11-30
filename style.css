@@ -545,3 +545,18 @@ body.in-app .wrap{max-width:none}
 .internal{font-size:12px;font-weight:600;color:var(--saffron-ink);background:#FFF4DE;padding:2px 10px;border-radius:999px}
 .team-cell span{display:block;font-weight:600}
 .team-cell small{display:block;color:var(--muted);font-size:12.5px}
+
+/* ───── Agents ───── */
+.region li.agent::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--saffron);margin-inline-end:6px;vertical-align:middle}
+.agents{margin-top:36px;background:var(--paper);border-radius:var(--radius-lg);padding:26px}
+.agents h3{font-size:20px;font-weight:700;color:var(--indigo-900)}
+.agents p{color:var(--muted);margin:4px 0 16px}
+.ag-table{width:100%;border-collapse:collapse}
+.ag-table th{text-align:start;font-size:13px;color:var(--muted);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line)}
+.ag-table td{padding:10px;border-bottom:1px solid var(--line);vertical-align:middle}
+.ag-table td:first-child{font-weight:600;color:var(--indigo);white-space:nowrap;width:1%}
+.ag-table .chips{margin-top:0}
+.chips span.all{background:#FFF4DE;color:var(--saffron-ink);font-weight:600}
+.ag-chips{margin-top:0}
+.brand-agents{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:14px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--radius)}
+.brand-agents b{color:var(--indigo-900);font-size:14.5px}
