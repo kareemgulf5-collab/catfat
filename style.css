@@ -74,7 +74,7 @@ html:not([lang="ar"]) .hero h1{max-width:16ch;letter-spacing:-.02em}
 .shelf::after{content:"";position:absolute;left:8%;right:8%;bottom:14px;height:26px;border-radius:50%;background:rgba(8,9,40,.45);filter:blur(14px);z-index:0}
 .shelf img{position:relative;z-index:1;width:31%;height:auto;max-height:100%;object-fit:contain;-webkit-filter:drop-shadow(0 18px 22px rgba(8,9,40,.4));filter:drop-shadow(0 18px 22px rgba(8,9,40,.4));-webkit-animation:rise .8s ease-out both;animation:rise .8s ease-out both}
 .shelf img:nth-child(1){-webkit-transform:rotate(-5deg);transform:rotate(-5deg);margin-bottom:10px}
-.shelf img:nth-child(2){width:34%;-webkit-animation-delay:.12s;animation-delay:.12s}
+.shelf img:nth-child(2){width:40%;-webkit-animation-delay:.12s;animation-delay:.12s}
 .shelf img:nth-child(3){-webkit-transform:rotate(5deg);transform:rotate(5deg);margin-bottom:10px;-webkit-animation-delay:.24s;animation-delay:.24s}
 @-webkit-keyframes rise{from{opacity:0}to{opacity:1}}
 @keyframes rise{from{opacity:0}to{opacity:1}}

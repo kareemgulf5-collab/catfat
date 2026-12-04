@@ -203,7 +203,7 @@ function viewHome(){
         </div>
         <div class="shelf" aria-hidden="true">
           <img src="${img('hero_popcorn')}" alt="">
-          <img src="${img('hero_mojo_jar')}" alt="">
+          <img src="${img('hero_mojo_light')}" alt="">
           <img src="${img('hero_crazycrinkle')}" alt="">
         </div>
       </div>
