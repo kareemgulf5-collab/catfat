@@ -52,10 +52,10 @@ export const BRANDS = [
         rows:[{price:1.8, weight:"30-40 gm", pack:"Bag", no:"Bag 15", box:"45×24×17.5", carton:"BAG 15 × 30-40 gm", cbm:"0.0186", ft:"3,100"}]},
       { id:"sp-puffs2", name:"Corn Snacks Puffs", name_ar:"بافس سناكس الذرة", name_fr:"Puffs de maïs", thumb:"t014", flav:"f014",
         flavours:["Cheddar Cheese","Seasoned Shrimps","Hot Lemon","Sweet Pepper","Basil & Tomato"],
-        rows:[{price:2.25, weight:"80-90 gm", pack:"Bag", no:"Bag 10", box:"44×25×27", carton:"BAG 10 × 80 gm", cbm:"0.0297", ft:"2,141"}]},
+        rows:[{price:2.25, weight:"70-75 gm", pack:"Bag", no:"Bag 10", box:"44×25×27", carton:"BAG 10 × 70-75 gm", cbm:"0.0297", ft:"2,141"}]},
       { id:"sp-cornrings", name:"Corn Rings", name_ar:"حلقات الذرة", name_fr:"Anneaux de maïs", thumb:"t015", flav:"f015",
         flavours:["Tasty Chicken","Seasoned Shrimps","Cheddar Cheese","Basil & Tomato","Chili & Lemon"],
-        rows:[{price:2.25, weight:"80-90 gm", pack:"Bag", no:"Bag 10", box:"44×25×27", carton:"BAG 10 × 80 gm", cbm:"0.0297", ft:"2,141"}]},
+        rows:[{price:2.25, weight:"60-70 gm", pack:"Bag", no:"Bag 10", box:"44×25×27", carton:"BAG 10 × 60-70 gm", cbm:"0.0297", ft:"2,141"}]},
     ]
   },
   {
@@ -180,6 +180,12 @@ export const BRANDS = [
       { id:"tl-tree", name:"Lollipops — Tree Display", name_ar:"مصاصات — شجرة عرض", name_fr:"Sucettes — arbre présentoir", thumb:"tl_tree", flav:"tl_flav_real",
         flavours:["Green Apple","Blueberry","Cola","Orange","Strawberry"],
         rows:[{price:15, weight:"14-15 gm", pack:"Tree", no:"Piece 72", box:"40×28×23", carton:"TREE 6 × 72 pcs", cbm:"0.0258", ft:"2,520"}]},
+      { id:"tl-jar50", name:"Fruits Lollipop — Jar 50", name_ar:"مصاصات فواكه — برطمان 50", name_fr:"Sucettes aux fruits — bocal 50", thumb:"tl_jar50", flav:"tl_flav_real",
+        flavours:["Green Apple","Blueberry","Cola","Orange","Strawberry"],
+        rows:[{price:null, weight:"14-15 gm", pack:"Jar", no:"Piece 50", box:"—", carton:"JAR 12 × 50 pcs", cbm:"—", ft:"—"}]},
+      { id:"tl-yogurt", name:"Yogurt Lollipop — Box", name_ar:"مصاصة زبادي — علبة", name_fr:"Sucette au yaourt — boîte", thumb:"tl_yogurt_box", flav:"tl_yogurt_box",
+        flavours:["Strawberry Yogurt","Mix"],
+        rows:[{price:null, weight:"14-15 gm", pack:"Box", no:"Piece 50", box:"—", carton:"BOX 8 × 50 pcs", cbm:"—", ft:"—"}]},
     ]
   },
   {
@@ -232,6 +238,12 @@ export const BRANDS = [
       { id:"lsf-box", name:"Mixed Fruit — Pyramid Box", name_ar:"فواكه مشكلة بدون سكر — علبة هرم", name_fr:"Fruits mixtes sans sucre — boîte pyramide", thumb:"t035", flav:"f035",
         flavours:["Mixed Fruit Lollipops","Mixed Fruit Gum","Mixed Fruit Bonbon"],
         rows:[{price:null, weight:"30-35 gm", pack:"Box", no:"Piece 30-35 gm", box:"33×25×28", carton:"BOX 24", cbm:"—", ft:"—"}]},
+      { id:"lsf-coffee", name:"Coffee Bon Bon — Box", name_ar:"بونبون قهوة بدون سكر — علبة", name_fr:"Bonbons café sans sucre — boîte", thumb:"lf_coffee_box", flav:"lf_coffee_box",
+        flavours:["Coffee"],
+        rows:[{price:null, weight:"32-35 gm", pack:"Box", no:"Piece 8", box:"—", carton:"BOX 6 × 8 pcs", cbm:"—", ft:"—"}]},
+      { id:"lsf-lollibox", name:"Mixed Fruit Lollipop — Box", name_ar:"مصاصة فواكه مشكلة بدون سكر — علبة", name_fr:"Sucettes fruits mixtes sans sucre — boîte", thumb:"lf_fruit_box", flav:"lf_fruit_box",
+        flavours:["Mixed Fruit"],
+        rows:[{price:null, weight:"14-15 gm", pack:"Box", no:"Piece 12", box:"—", carton:"BOX 6 × 12 pcs", cbm:"—", ft:"—"}]},
     ]
   },
 ];
