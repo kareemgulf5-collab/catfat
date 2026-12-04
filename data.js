@@ -140,7 +140,7 @@ export const BRANDS = [
     color: "#5a2a7a",
     accent: "#ff7a3d",
     cat: "lollipops",
-    logo: "logo_mojo",
+    logo: "logo_mojo3",
     products: [
       { id:"mj-bag", name:"Bubble Gum Lollipop — Bag", name_ar:"مصاصة محشية لبان — كيس", name_fr:"Sucette fourrée chewing-gum — sachet", thumb:"hero_mojo_red", flav:"f024",
         flavours:["Mango","Strawberry","Berries","Mixed Monster flavors"],
@@ -245,7 +245,7 @@ export const BRANDS = [
       { id:"lsf-bonbon", name:"Sugar Free Bon Bon — Box", name_ar:"بونبون بدون سكر — علبة", name_fr:"Bonbons sans sucre — boîte", thumb:"lf_bonbon_3", flav:"lf_bonbon_3",
         flavours:["Mighty Mix — Mixed Fruits","Chill Mint","Cool Coffee"],
         rows:[{price:null, weight:"32-35 gm", pack:"Box", no:"Piece 8", box:"—", carton:"BOX 6 × 8 pcs", cbm:"—", ft:"—"}]},
-      { id:"lsf-lollibox", name:"Sugar Free Lollipop — Box", name_ar:"مصاصة بدون سكر — علبة", name_fr:"Sucettes sans sucre — boîte", thumb:"lf_fruit_box", flav:"lf_lolli_4",
+      { id:"lsf-lollibox", name:"Sugar Free Lollipop — Box", name_ar:"مصاصة بدون سكر — علبة", name_fr:"Sucettes sans sucre — boîte", thumb:"lf_fruit_box2", flav:"lf_lolli_4",
         flavours:["Mixed Fruit","Mango","Strawberry","Green Apple"],
         rows:[{price:null, weight:"14-15 gm", pack:"Box", no:"Piece 12", box:"—", carton:"BOX 6 × 12 pcs", cbm:"—", ft:"—"}]},
     ]
